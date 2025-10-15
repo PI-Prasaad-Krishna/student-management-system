@@ -1,0 +1,60 @@
+# ==================================
+# Logs & Secrets (Security)
+# ==================================
+# Log files
+*.log
+logs/
+
+# Local configuration files to avoid committing secrets
+application-local.properties
+application-dev.properties
+
+# JVM crash dumps
+hs_err_pid*
+
+
+# ==================================
+# Build Output & Dependencies
+# ==================================
+# Maven build output
+target/
+
+# Maven wrapper JAR - it's downloaded automatically
+.mvn/wrapper/maven-wrapper.jar
+
+
+# ==================================
+# IDE & Editor Specific
+# ==================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# STS / Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans
+nbproject/
+build/
+dist/
+
+
+# ==================================
+# Operating System Files
+# ==================================
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
